@@ -11,6 +11,8 @@ package-lock.json
 
 dist
 
+DS_Store
+
 .env
 !.env.examples
 !.env.example

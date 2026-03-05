@@ -13,5 +13,3 @@ const connections = await mysql.createConnection({
 });
 
 export const db = drizzle(connections);
-
-console.log(db);

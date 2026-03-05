@@ -6,9 +6,11 @@
   "type": "module",
   "scripts": {
     "build": "tsc",
-    "dev": "node src/server.ts",
+    "dev": "tsx watch src/server.ts",
     "format": "prettier --write .",
-    "generate:auth": "npx auth@latest generate"
+    "generate:auth": "npx auth@latest generate --output src/db/schema/auth-schema.ts",
+    "generate:drizzle": "npx drizzle-kit generate",
+    "migrate:drizzle": "npx drizzle-kit migrate"
   },
   "dependencies": {
     "@better-auth/drizzle-adapter": "^1.5.3",
