@@ -14,6 +14,7 @@ dist
 DS_Store
 
 .env
+frontendauth/.env
 !.env.examples
 !.env.example
 
